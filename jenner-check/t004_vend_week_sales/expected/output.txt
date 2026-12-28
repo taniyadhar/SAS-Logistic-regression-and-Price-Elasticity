@@ -1,0 +1,24 @@
+                                                   The Jenner System               07:58 Monday, December 28, 2026     1
+
+                                                 Obs    VEND    dollars
+
+                                                  1      100     241.0
+                                                  2      102     164.0
+                                                  3      101      73.5
+                                                  4      103      63.0
+
+                                                   The Jenner System               07:58 Monday, December 28, 2026     2
+
+                                                 Obs    WEEK    dollars
+
+                                                   1      2       84.0
+                                                   2      8       84.0
+                                                   3      5       73.5
+                                                   4      1       57.0
+                                                   5      7       57.0
+                                                   6      4       48.0
+                                                   7     10       48.0
+                                                   8      6       35.0
+                                                   9      3       27.5
+                                                  10      9       27.5
+

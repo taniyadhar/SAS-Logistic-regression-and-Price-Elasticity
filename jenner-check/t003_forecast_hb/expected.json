@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-28T07:58:38.481466Z",
+  "_captured_run_id": "r_8f26e4234b5a442488f72ab9686ead96",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.TS1 has 80 observations and 2 variables.",
+    "NOTE: The data set WORK.RAM1 has 52 observations and 3 variables.",
+    "NOTE: PROCEDURE FORECAST used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

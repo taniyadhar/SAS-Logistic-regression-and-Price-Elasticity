@@ -1,0 +1,75 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Mock rows shaped like Top6_hb_FINAL from Group5_Project_Binary Logit_Code.sas */
+4          data Top6_hb_FINAL;
+5          length Brand $1 Feature_coupon Feature_largead Feature_mediumad Feature_smallad 8;
+6          do i = 1 to 96;
+7            Cable_TV = mod(i*7,5) > 1;
+8            Family_Size_1 = mod(i*3,7) < 3;
+9            Family_Size_2 = mod(i*5,7) in (3,4);
+10           Feature_largead = mod(i*11,13) = 0;
+11           Feature_mediumad = mod(i*11,13) = 1;
+12           Feature_coupon = mod(i*11,13) = 2;
+13           Feature_smallad = mod(i*11,13) = 3;
+14           HH_Income = mod(i*13,3);
+15           MAJOR_DISPLAY = mod(i*17,11) < 2;
+16           MINOR_DISPLAY = mod(i*17,11) in (2,3,4);
+17           MALE_SMOKE = mod(i*19,9) < 3;
+18           NOT_Employed = mod(i*23,8) < 2;
+19           No_Children = mod(i*29,5) < 3;
+20           Panel_YES = mod(i*31,6) < 4;
+21           PriceReduction = mod(i*37,10) < 3;
+22           VOL_EQ = 0.5 + mod(i*41,7)/4;
+23           DOLLARS = 3 + mod(i*43,17)/2 + 2*VOL_EQ;
+24           score = 0.5*Cable_TV - 0.6*MAJOR_DISPLAY + 0.4*PriceReduction - 0.1*DOLLARS + 0.4*Panel_YES - 0.3*MALE_SMOKE + (mod(i*53,10)-4.5)*0.9 + (mod(i*59,7)-3)*0.5;
+25           if score > 0 then Brand = '1'; else Brand = '0';
+26           output;
+27         end;
+28         drop i score;
+29         run;
+
+NOTE: The data set WORK.TOP6_HB_FINAL has 96 observations and 18 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+30
+31         proc logistic data = Top6_hb_FINAL;
+32         class   Cable_TV  Family_Size_1 Family_Size_2  Feature_largead Feature_mediumad  Feature_coupon Feature_smallad  HH_Income   MAJOR_DISPLAY  MALE_SMOKE MINOR_DISPLAY    NOT_Employed     No_Children  Panel_YES PriceReduction  ;
+33         model Brand(event='1') = Cable_TV  Family_Size_1 Family_Size_2 Feature_largead Feature_mediumad  Feature_coupon Feature_smallad   HH_Income  MAJOR_DISPLAY  MALE_SMOKE MINOR_DISPLAY    NOT_Employed    No_Children  Panel_YES PriceReduction VOL_EQ  DOLLARS ;
+34         OUTPUT OUT=top6_hb_out_SIG1 P=PRED_PROB;
+35         run;
+NOTE: PROC LOGISTIC is modeling the probability that Brand='1'.
+NOTE: Convergence criterion (GCONV=1E-8) satisfied.
+NOTE: The data set WORK.TOP6_HB_OUT_SIG1 has 96 observations and 20 variables.
+NOTE: There were 96 observations read from the data set WORK.TOP6_HB_FINAL.
+NOTE: PROCEDURE LOGISTIC used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+36
+37         DATA BL_final;SET top6_hb_out_SIG1;
+38         IF PRED_PROB>0.5 THEN P_final='yes';
+39         IF PRED_PROB<=0.5 THEN P_final='no';
+40         RUN;
+
+NOTE: There were 96 observations read from the data set WORK.TOP6_HB_OUT_SIG1.
+NOTE: The data set WORK.BL_FINAL has 96 observations and 21 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+41
+42         proc freq data=BL_final;
+43         tables brand*P_final;
+44         run;
+NOTE: There were 96 observations read from the data set WORK.BL_FINAL.
+NOTE: PROCEDURE FREQ used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

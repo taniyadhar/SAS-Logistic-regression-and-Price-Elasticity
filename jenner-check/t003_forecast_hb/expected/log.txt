@@ -1,0 +1,45 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* Mock weekly Hills Brothers dollar sales shaped like TS1 in TimeSeries Group5.sas */
+4          data TS1;
+5          do week = 1 to 80;
+6            dollars = 5000 + 12*week + 400*sin(week/4) + 150*mod(week*37,7);
+7            output;
+8          end;
+9          run;
+
+NOTE: The data set WORK.TS1 has 80 observations and 2 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+10
+11         proc forecast data=TS1
+12         	lead=52
+13         	out=ram1;
+14         var dollars;
+15         run;
+NOTE: The data set WORK.RAM1 has 52 observations and 3 variables.
+NOTE: PROCEDURE FORECAST used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+16         proc print data=ram1 ;
+17         run;
+
+NOTE: There were 52 observations read from the data set WORK.RAM1.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+18         proc means data = ram1; Var dollars; run;
+NOTE: There were 52 observations read from the data set WORK.RAM1.
+NOTE: PROCEDURE MEANS used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

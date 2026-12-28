@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_forecast_hb",
+  "source_file": "Group5_Project_Binary Logit_Code.sas",
+  "source_blob_sha": "80fa6e5f92ee0ef209aa08c0653d167a00c5c867",
+  "source_commit": "df7b4cc70e1cc6bced0461deca3297627b8ef2eb",
+  "notes": "PROC FORECAST lead=52 on 80 mock weekly sales rows shaped like TS1."
+}
