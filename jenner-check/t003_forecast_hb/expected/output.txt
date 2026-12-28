@@ -1,0 +1,68 @@
+                                                   The Jenner System               07:58 Monday, December 28, 2026     1
+
+                                          Obs     _TYPE_     _LEAD_    dollars
+
+                                            1    FORECAST       1      6449.14
+                                            2    FORECAST       2      6695.10
+                                            3    FORECAST       3      7034.31
+                                            4    FORECAST       4      6357.54
+                                            5    FORECAST       5      6579.49
+                                            6    FORECAST       6      6731.42
+                                            7    FORECAST       7      6922.35
+                                            8    FORECAST       8      6096.94
+                                            9    FORECAST       9      6225.43
+                                           10    FORECAST      10      6543.32
+                                           11    FORECAST      11      5947.32
+                                           12    FORECAST      12      6153.11
+                                           13    FORECAST      13      6274.70
+                                           14    FORECAST      14      6518.69
+                                           15    FORECAST      15      5867.92
+                                           16    FORECAST      16      6089.60
+                                           17    FORECAST      17      6548.43
+                                           18    FORECAST      18      6150.99
+                                           19    FORECAST      19      6439.42
+                                           20    FORECAST      20      6600.91
+                                           21    FORECAST      21      6917.27
+                                           22    FORECAST      22      6405.59
+                                           23    FORECAST      23      6640.98
+                                           24    FORECAST      24      7104.30
+                                           25    FORECAST      25      6733.84
+                                           26    FORECAST      26      6934.68
+                                           27    FORECAST      27      6969.54
+                                           28    FORECAST      28      7186.79
+                                           29    FORECAST      29      6645.60
+                                           30    FORECAST      30      6750.18
+                                           31    FORECAST      31      7091.69
+                                           32    FORECAST      32      6656.79
+                                           33    FORECAST      33      6737.72
+                                           34    FORECAST      34      6663.98
+                                           35    FORECAST      35      6831.52
+                                           36    FORECAST      36      6336.86
+                                           37    FORECAST      37      6421.84
+                                           38    FORECAST      38      6769.47
+                                           39    FORECAST      39      6413.13
+                                           40    FORECAST      40      6537.99
+                                           41    FORECAST      41      6520.69
+                                           42    FORECAST      42      6780.56
+                                           43    FORECAST      43      6444.11
+                                           44    FORECAST      44      6599.65
+                                           45    FORECAST      45      7007.72
+                                           46    FORECAST      46      6749.38
+                                           47    FORECAST      47      6913.46
+                                           48    FORECAST      48      6915.98
+                                           49    FORECAST      49      7191.14
+                                           50    FORECAST      50      6902.57
+                                           51    FORECAST      51      7007.26
+                                           52    FORECAST      52      7342.15
+
+                                                   The Jenner System               07:58 Monday, December 28, 2026     2
+
+                                                  The MEANS Procedure
+
+                                              Analysis Variable : dollars
+
+                            N            Mean         Std Dev         Minimum         Maximum
+                           ------------------------------------------------------------------
+                           52         6641.36     331.3842913         5867.92         7342.15
+                           ------------------------------------------------------------------
+

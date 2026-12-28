@@ -1,0 +1,213 @@
+                                                   The Jenner System               07:58 Monday, December 28, 2026     1
+
+                                                 The LOGISTIC Procedure
+
+                                                   Model Information              
+
+                                     Data Set                   WORK.TOP6_HB_FINAL
+                                     Response Variable          Brand             
+                                     Number of Response Levels  2                 
+                                     Model                      binary logit      
+                                     Optimization Technique     Fisher's scoring  
+
+
+                                           Number of Observations Read     96
+                                           Number of Observations Used     96
+
+
+                                                   Response Profile     
+
+                                               Ordered             Total
+                                                 Value  Brand  Frequency
+
+                                                     1  0             54
+                                                     2  1             42
+
+                                           Probability modeled is Brand='1'.
+
+
+                                                Class Level Information       
+
+                                                                     Design
+                                         Class             Value   Variables
+                                         ----------------  -----  -----  -----
+                                         Cable_TV          0          1       
+                                                           1         -1       
+                                     
+                                         Family_Size_1     0          1       
+                                                           1         -1       
+                                     
+                                         Family_Size_2     0          1       
+                                                           1         -1       
+                                     
+                                         Feature_largead   0          1       
+                                                           1         -1       
+                                     
+                                         Feature_mediumad  0          1       
+                                                           1         -1       
+                                     
+                                         Feature_coupon    0          1       
+                                                           1         -1       
+                                     
+                                         Feature_smallad   0          1       
+                                                           1         -1       
+                                     
+                                         HH_Income         0          1      0
+                                                           1          0      1
+                                                           2         -1     -1
+                                     
+                                         MAJOR_DISPLAY     0          1       
+                                                           1         -1       
+                                     
+                                         MALE_SMOKE        0          1       
+                                                           1         -1       
+                                     
+                                         MINOR_DISPLAY     0          1       
+                                                           1         -1       
+                                     
+                                         NOT_Employed      0          1       
+                                                           1         -1       
+                                     
+                                         No_Children       0          1       
+                                                           1         -1       
+                                     
+                                         Panel_YES         0          1       
+                                                           1         -1       
+                                     
+                                         PriceReduction    0          1       
+                                                           1         -1       
+
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+
+                                                  Model Fit Statistics      
+
+                                                                   Intercept
+                                                       Intercept         and
+                                            Criterion       Only  Covariates
+                                            ---------  ---------  ----------
+                                            AIC          133.580     136.135
+                                            SC           136.145     184.857
+                                            -2 Log L     131.580      98.135
+
+
+                                        Testing Global Null Hypothesis: BETA=0     
+
+                                    Test              Chi-Square     DF  Pr > ChiSq
+                                    ----------------  ----------  -----  ----------
+                                    Likelihood Ratio     33.4458     18      0.0147
+                                    Score                27.4616     18      0.0707
+                                    Wald                 19.0685     18      0.3876
+
+
+                                              Type 3 Analysis of Effects           
+
+                                                                   Wald            
+                                    Effect               DF  Chi-Square  Pr > ChiSq
+                                    ----------------  -----  ----------  ----------
+                                    Cable_TV              1      7.4212      0.0064
+                                    Family_Size_1         1      1.6692      0.1964
+                                    Family_Size_2         1      3.0778      0.0794
+                                    Feature_largead       1      4.1232      0.0423
+                                    Feature_mediumad      1      0.0367      0.8480
+                                    Feature_coupon        1      0.6669      0.4141
+                                    Feature_smallad       1      1.0192      0.3127
+                                    HH_Income             2      1.5165      0.4685
+                                    MAJOR_DISPLAY         1      0.9503      0.3296
+                                    MALE_SMOKE            1      0.7636      0.3822
+                                    MINOR_DISPLAY         1      0.0021      0.9636
+                                    NOT_Employed          1      0.0084      0.9270
+                                    No_Children           1      0.9549      0.3285
+                                    Panel_YES             1      0.8273      0.3630
+                                    PriceReduction        1     14.6184      0.0001
+                                    VOL_EQ                1      0.2265      0.6342
+                                    DOLLARS               1      0.2572      0.6121
+
+
+                                        Analysis of Maximum Likelihood Estimates                 
+
+                                                                 Standard        Wald            
+                       Parameter                   DF  Estimate     Error  Chi-Square  Pr > ChiSq
+                       ----------------  -----  -----  --------  --------  ----------  ----------
+                       Intercept                    1    0.6640    1.5512      0.1833      0.6686
+                       Cable_TV          0          1   -1.1820    0.4339      7.4212      0.0064
+                       Family_Size_1     0          1    0.3718    0.2878      1.6692      0.1964
+                       Family_Size_2     0          1   -0.5091    0.2902      3.0778      0.0794
+                       Feature_largead   0          1   -1.0332    0.5088      4.1232      0.0423
+                       Feature_mediumad  0          1   -0.0949    0.4954      0.0367      0.8480
+                       Feature_coupon    0          1   -0.3976    0.4869      0.6669      0.4141
+                       Feature_smallad   0          1    0.5563    0.5511      1.0192      0.3127
+                       HH_Income         0          1   -0.1798    0.4120      0.1904      0.6626
+                       HH_Income         1          1   -0.2732    0.3643      0.5624      0.4533
+                       MAJOR_DISPLAY     0          1    0.3628    0.3722      0.9503      0.3296
+                       MALE_SMOKE        0          1    0.2349    0.2688      0.7636      0.3822
+                       MINOR_DISPLAY     0          1    0.0136    0.2975      0.0021      0.9636
+                       NOT_Employed      0          1    0.0283    0.3093      0.0084      0.9270
+                       No_Children       0          1   -0.3133    0.3206      0.9549      0.3285
+                       Panel_YES         0          1   -0.2787    0.3064      0.8273      0.3630
+                       PriceReduction    0          1   -1.5006    0.3925     14.6184      0.0001
+                       VOL_EQ                       1    0.2931    0.6158      0.2265      0.6342
+                       DOLLARS                      1   -0.0544    0.1073      0.2572      0.6121
+
+
+                                                  Odds Ratio Estimates                
+
+                                                              Point      95% Wald
+                                  Effect                   Estimate  Confidence Limits
+                                  -----------------------  --------  -------  --------
+                                  Cable_TV         0 vs 1     0.094    0.017     0.515
+                                  Family_Size_1    0 vs 1     2.104    0.681     6.500
+                                  Family_Size_2    0 vs 1     0.361    0.116     1.127
+                                  Feature_largead  0 vs 1     0.127    0.017     0.931
+                                  Feature_mediumad 0 vs 1     0.827    0.119     5.766
+                                  Feature_coupon   0 vs 1     0.451    0.067     3.045
+                                  Feature_smallad  0 vs 1     3.043    0.351    26.388
+                                  HH_Income        0 vs 2     0.531    0.134     2.112
+                                  HH_Income        1 vs 2     0.484    0.143     1.632
+                                  MAJOR_DISPLAY    0 vs 1     2.066    0.480     8.886
+                                  MALE_SMOKE       0 vs 1     1.600    0.558     4.589
+                                  MINOR_DISPLAY    0 vs 1     1.027    0.320     3.298
+                                  NOT_Employed     0 vs 1     1.058    0.315     3.558
+                                  No_Children      0 vs 1     0.534    0.152     1.878
+                                  Panel_YES        0 vs 1     0.573    0.172     1.903
+                                  PriceReduction   0 vs 1     0.050    0.011     0.232
+                                  VOL_EQ                      1.341    0.401     4.482
+                                  DOLLARS                     0.947    0.767     1.169
+
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant   81.3  Somers' D  0.627
+                             Percent Discordant   18.7  Gamma      0.627
+                             Percent Tied          0.0  Tau-a      0.312
+                             Pairs                2268  c          0.813
+
+                                                   The Jenner System               07:58 Monday, December 28, 2026     2
+
+                                                   The FREQ Procedure
+
+                                               Table of Brand by P_final
+
+                                          Brand     P_final
+
+                                          Frequency|
+                                          Percent  |
+                                          Row Pct  |
+                                          Col Pct  |no      |yes     |  Total
+                                          ---------+--------+--------+
+                                          0        |     43 |     11 |     54
+                                                   |  44.79 |  11.46 |  56.25
+                                                   |  79.63 |  20.37 |
+                                                   |  78.18 |  26.83 |
+                                          ---------+--------+--------+
+                                          1        |     12 |     30 |     42
+                                                   |  12.50 |  31.25 |  43.75
+                                                   |  28.57 |  71.43 |
+                                                   |  21.82 |  73.17 |
+                                          ---------+--------+--------+
+                                          Total          55       41       96
+                                                      57.29    42.71   100.00
+

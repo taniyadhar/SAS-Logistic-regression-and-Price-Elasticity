@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_binary_logit",
+  "source_file": "Group5_Project_Binary Logit_Code.sas",
+  "source_blob_sha": "80fa6e5f92ee0ef209aa08c0653d167a00c5c867",
+  "source_commit": "df7b4cc70e1cc6bced0461deca3297627b8ef2eb",
+  "notes": "Binary logit with dummy-coded predictors plus confusion matrix; 96 mock rows shaped like Top6_hb_FINAL."
+}

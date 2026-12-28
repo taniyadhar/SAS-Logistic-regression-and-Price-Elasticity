@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-28T07:58:37.322815Z",
+  "_captured_run_id": "r_8d4b021ba9784d5da9280bdf0a69ec8d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.TOP6_HB_FINAL has 96 observations and 18 variables.",
+    "NOTE: The data set WORK.TOP6_HB_OUT_SIG1 has 96 observations and 20 variables.",
+    "NOTE: The data set WORK.BL_FINAL has 96 observations and 21 variables.",
+    "NOTE: PROCEDURE LOGISTIC used"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
